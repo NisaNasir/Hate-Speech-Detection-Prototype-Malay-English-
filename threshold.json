@@ -1,0 +1,5 @@
+{
+ "theta": 0.28,
+ "model": "Logistic Regression",
+ "objective": "F2 on out-of-fold predictions"
+}
