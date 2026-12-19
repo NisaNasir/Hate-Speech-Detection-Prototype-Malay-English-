@@ -56,9 +56,11 @@ if st.button("Run Real-Time Moderation"):
             else:
                 st.success("### Classification: NON-HATE ✅ (not flagged)")
         with c2:
-            st.metric("Hate-speech probability", f"{prob * 100:.2f}%")
+            st.metric("Model score (0 to 1)", f"{prob:.2f}", help="Not a calibrated probability: see the warning below.")
         with c3:
             st.metric("End-to-end CPU latency", f"{latency:.2f} ms")
+
+        st.warning("The score comes from a model trained on one benchmark. Because of source bias and limited generalisability, a high score is not a reliable probability that a post is hate speech. Use it only to rank posts for human review.")
 
         st.subheader("🔍 Preprocessing Pipeline Inspection")
         clean = pipe.named_steps["prep"].transform([user_input])[0]
