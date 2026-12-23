@@ -1,5 +1,6 @@
 {
- "theta": 0.28,
+ "theta": 0.27,
  "model": "Logistic Regression",
- "objective": "F2 on out-of-fold predictions"
+ "objective": "F2 on out-of-fold predictions",
+ "dictionary": "restricted (35 rules)"
 }
